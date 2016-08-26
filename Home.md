@@ -12,3 +12,7 @@ Welcome to the com-css-web wiki!
 11、在线文件上传和下载(fileupload)
 12、网上投票系统(smartBi)
 13、生成报表(报表插件)
+14、地图相关
+15、打印输出
+16、弹出提示框
+17、分页smarttable
